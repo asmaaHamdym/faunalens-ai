@@ -1,0 +1,7 @@
+{
+  "name": "FaunaLens AI",
+  "description": "A modern, minimalist AI-powered animal identifier application. Upload a photo to instantly identify species, view habitats, and generate cute avatars.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
